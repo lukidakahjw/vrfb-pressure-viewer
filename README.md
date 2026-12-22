@@ -1,12 +1,16 @@
 # 液流电池电极孔隙压力场与速度场
 
-在相同坐标比较模型 A、B 各自开孔前后的压力、速度和流动死区。两个网页均可单独下载、离线使用，每个网页内的有孔、无孔两幅图同步缩放。
+在相同坐标比较模型 A、B 各自开孔前后的压力、速度和流动死区。压力场与速度场网页支持有孔、无孔两幅图同步缩放，三个网页均可单独下载、离线使用。
+
+**[速度阈值与低速区面积对照 · 查看曲线和数据](thresholds/README.md)**　·　[下载阈值交互网页及表格（ZIP）](https://github.com/lukidakahjw/vrfb-pressure-viewer/raw/refs/heads/main/thresholds/vrfb-thresholds.zip)
+
+阈值分析覆盖整片电极的 14,900 个孔外窗口，可调整速度阈值和最小连通面积。下方两个流场网页展示大孔附近的局部逐点数据，图中的死区边界沿用原判据。
 
 **[下载速度场网页（18.9 MB）](https://github.com/lukidakahjw/vrfb-pressure-viewer/raw/refs/heads/main/velocity.html)**　·　[下载压力场网页（19.6 MB）](https://github.com/lukidakahjw/vrfb-pressure-viewer/raw/refs/heads/main/index.html)　·　[下载整个项目（ZIP）](https://github.com/lukidakahjw/vrfb-pressure-viewer/archive/refs/heads/main.zip)
 
 ![模型 A 的速率、流向和死区边界](08-A-speed-direction.png)
 
-## 查看数据
+## 查看压力场与速度场
 
 1. 用新版 Edge 或 Chrome 打开下载好的 HTML。速度场用 `velocity.html`，压力场用 `index.html`。如下载了整个项目，请先解压 ZIP。
 2. 选择模型 A 或 B，用滚轮缩放、拖动平移，单击锁定坐标。左边的全高定位图用于选择纵向位置。
@@ -14,7 +18,7 @@
 4. 选择「死区特写」可查看孔边实例。用「死区定位」切换不同位置。灰色表示纤维，死区轮廓在压力图和速率图上为红色，在分量图上为紫色。
 5. 两幅图共用色标。比较不同视野时请固定色标，或手动输入上下限。「保存当前对照图」导出 PNG。速度网页的「导出视野 CSV」会保存左右两个工况的坐标、两项速度分量、速率和区域标记。
 
-## 数据范围与工况
+## 压力场与速度场的数据范围及工况
 
 采样区域为 x = 14.5–15.5 mm，y = 0–5 mm，覆盖宽 200 μm 的中央大孔及其上、下游各 400 μm。每个工况有 501 × 2,501 个采样点，间距为 2 μm，四个工况合计 5,012,004 个点。流向从左至右。
 
@@ -77,4 +81,4 @@ for name in ("A0", "A1"):
 
 [邻域速率](07-speed-neighborhood.png) · [模型 A 速率与流向](08-A-speed-direction.png) · [模型 B 速率与流向](09-B-speed-direction.png) · [横向速度 v](10-transverse-velocity.png) · [轴向速度 u](11-axial-velocity.png)
 
-图 6、8、9 的局部放大图按几何圆心绘制纤维，插值仅用于显示。可导出数据限于上述 1 mm × 5 mm 邻域。仓库不含全域原始求解文件。
+图 6、8、9 的局部放大图按几何圆心绘制纤维，插值仅用于显示。逐点流场数据限于上述 1 mm × 5 mm 邻域。仓库不含全域原始求解文件。
